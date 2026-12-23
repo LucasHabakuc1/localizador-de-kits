@@ -1,0 +1,15 @@
+# Dados da empresa: nunca subir
+*.txt
+*.pdf
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+
+# Segredos
+.env
+.env.*
+
+# Sistema
+.DS_Store
+Thumbs.db
